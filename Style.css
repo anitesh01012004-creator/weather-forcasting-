@@ -1,0 +1,80 @@
+body {
+    background-image: url(image.png);
+  font-family: Arial, sans-serif;
+  
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+    
+  
+  padding: 30px;
+  border-radius: 8px;
+  width: 350px;
+  text-align: center;
+  
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+form input {
+  width: 70%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  
+  border-radius: 5rem;
+}
+
+form button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #5563DE;
+  color: white;
+  border-radius: 5rem;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #3a44b8;
+}
+
+.weather-card {
+  margin-top: 20px;
+}
+
+.time_location p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.time_location span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.temp {
+  font-size: 2.5rem;
+  margin: 15px 0;
+}
+
+.condition p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
